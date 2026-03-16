@@ -1,0 +1,25 @@
+name: offbeat_travel
+description: A travel app for discovering offbeat locations
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  
+  # Image picker for selecting photos from gallery or camera
+  image_picker: ^1.0.7
+  
+  # For handling permissions
+  permission_handler: ^11.3.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
